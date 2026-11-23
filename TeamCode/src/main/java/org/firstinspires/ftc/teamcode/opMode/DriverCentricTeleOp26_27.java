@@ -9,10 +9,8 @@ import org.firstinspires.ftc.teamcode.subsystems.MecanumDrive25_26;
 import org.firstinspires.ftc.teamcode.subsystems.MecanumDrive26_27;
 import org.firstinspires.ftc.teamcode.subsystems.Outtake25_26;
 import org.firstinspires.ftc.teamcode.subsystems.Outtake26_27;
-
-public class DriverCentricTeleOp26_27 {
-    @TeleOp(name = "TeleOp - THIS ONE 24349")
-    public class DriverCentricTeleOp26_27 extends OpMode {
+ @TeleOp(name = "TeleOp - THIS ONE 24349")
+ public class DriverCentricTeleOp26_27 extends OpMode {
 
         //private Intake intake;
         //private Delivery delivery;
