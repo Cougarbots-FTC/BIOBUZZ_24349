@@ -14,14 +14,21 @@ public class Intake26_27 {
 
         HardwareMap hardwareMap = mode.hardwareMap;
         intake = hardwareMap.get(DcMotor.class, "Intake");   //e 1
-        //intake.setDirection(DcMotor.Direction.REVERSE);
-
 
     }
 
     public void teleOp() {
 
-        intake.setPower(-driver2.right_stick_y);
+
+        if (driver2.right_trigger_pressed) {
+            intake.setPower(-1);
+        }
+        else if (driver2.left_trigger_pressed) {
+            intake.setPower(1);
+        } else {
+            intake.setPower(0);
+        }
+
 
     }
 }
