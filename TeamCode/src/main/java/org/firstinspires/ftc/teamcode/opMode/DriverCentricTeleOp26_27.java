@@ -18,7 +18,7 @@ import org.firstinspires.ftc.teamcode.subsystems.Outtake26_27;
         public void init() {
             outtake = new Outtake26_27(this);
             mecanumDrive = new MecanumDrive26_27(this);
-            //holder = new Holder(this);
+            holder = new Holder(this);
             intake = new Intake26_27(this);
 
         }

@@ -30,7 +30,7 @@ import org.firstinspires.ftc.robotcore.external.navigation.CurrentUnit;
 
             //this will make drivetrain used correctly
             back_left.setDirection(DcMotorEx.Direction.REVERSE);
-            //front_right.setDirection(DcMotorEx.Direction.REVERSE);
+            front_right.setDirection(DcMotorEx.Direction.REVERSE);
             //back_right.setDirection(DcMotorEx.Direction.REVERSE);
 
             back_left.setZeroPowerBehavior(DcMotorEx.ZeroPowerBehavior.BRAKE);
@@ -99,12 +99,12 @@ import org.firstinspires.ftc.robotcore.external.navigation.CurrentUnit;
 */
 
         // Thanks to FTC16072 for sharing this code!!
-        public void Auto(int time) {
+        public void auto(int time, double speed) {
 
-            front_left.setPower(AUTO_SPEED);
-            front_right.setPower(AUTO_SPEED);
-            back_left.setPower(AUTO_SPEED);
-            back_right.setPower(AUTO_SPEED);
+            front_left.setPower(speed);
+            front_right.setPower(speed);
+            back_left.setPower(speed);
+            back_right.setPower(speed);
 
             try {
                 sleep(time);
