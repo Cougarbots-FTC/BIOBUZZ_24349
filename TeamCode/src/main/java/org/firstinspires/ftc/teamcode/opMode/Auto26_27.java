@@ -20,7 +20,7 @@ public class Auto26_27 extends LinearOpMode {
         runtime.reset();
 
         //TODO: test if time and power are good
-        mecanumDrive.auto(350, 0.7);
+        mecanumDrive.auto(350, 0.65);
 
         while (opModeIsActive()){// && (runtime.seconds() < 10.0)) {
             //telemetry.addData("Status", "Auto move complete");
